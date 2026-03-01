@@ -5,7 +5,7 @@ export function TitleBar(): JSX.Element {
       style={{
         display: 'flex',
         alignItems: 'center',
-        padding: '10px 14px',
+        padding: '36px 14px 10px 14px',
         borderBottom: '1px solid rgba(255,255,255,0.05)',
         flexShrink: 0,
         gap: 9

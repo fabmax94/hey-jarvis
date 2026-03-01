@@ -39,10 +39,12 @@ export function createTray(): Tray {
     }
   ])
 
-  tray.setContextMenu(contextMenu)
-
   tray.on('click', () => {
     toggleMainWindow(tray?.getBounds())
+  })
+
+  tray.on('right-click', () => {
+    tray?.popUpContextMenu(contextMenu)
   })
 
   return tray
